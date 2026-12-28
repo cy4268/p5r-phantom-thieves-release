@@ -22,7 +22,7 @@
       "伪同层前端"
     ],
     "creator": "cy4268",
-    "character_version": "0.5.0",
+    "character_version": "0.5.1",
     "extensions": {
       "talkativeness": "0.5",
       "fav": false,
@@ -74,7 +74,7 @@
             "enabled": true,
             "name": "心之怪盗团",
             "id": "eec08ab4-3f47-44cf-1b3a-1ab856fb9f9c",
-            "content": "// 心之怪盗团 · 入口（D-14 远程加载）：主程序和图片不在卡里，按顺序尝试下面的来源。\n(async () => {\n  const sources = [`https://cdn.jsdelivr.net/gh/cy4268/p5r-phantom-thieves-release@0.5.0/p5r.js`, `https://testingcf.jsdelivr.net/gh/cy4268/p5r-phantom-thieves-release@0.5.0/p5r.js`];\n  for (const url of sources) {\n    try {\n      await import(url);\n      return;\n    } catch (error) {\n      console.warn('[P5R] 来源加载失败：', url, error);\n    }\n  }\n  toastr.error('心之怪盗团的主程序加载失败：所有来源都连不上。请检查网络后刷新页面。', '', { timeOut: 0 });\n})();",
+            "content": "// 心之怪盗团 · 入口（D-14 远程加载）：主程序和图片不在卡里，按顺序尝试下面的来源。\n(async () => {\n  const sources = [`https://cdn.jsdelivr.net/gh/cy4268/p5r-phantom-thieves-release@0.5.1/p5r.js`, `https://testingcf.jsdelivr.net/gh/cy4268/p5r-phantom-thieves-release@0.5.1/p5r.js`];\n  for (const url of sources) {\n    try {\n      await import(url);\n      return;\n    } catch (error) {\n      console.warn('[P5R] 来源加载失败：', url, error);\n    }\n  }\n  toastr.error('心之怪盗团的主程序加载失败：所有来源都连不上。请检查网络后刷新页面。', '', { timeOut: 0 });\n})();",
             "info": "",
             "button": {
               "enabled": true,
